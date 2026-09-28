@@ -4,7 +4,7 @@
 
 **Effective date:** 2026-09-20
 
-TrevVM is distributed as open-source software. The repository maintainer does not intentionally operate a central TrevVM telemetry service, and the code reviewed for this documentation does not implement analytics, account tracking, or a TrevVM-hosted data collection endpoint.
+TrevVM is distributed as open-source software. TrevVM and its maintainers does not intentionally operate a central TrevVM telemetry service, and the code reviewed for this documentation does not implement analytics, account tracking, or a TrevVM-hosted data collection endpoint.
 
 When you run TrevVM, data may still be processed by the systems you choose to use, including:
 
