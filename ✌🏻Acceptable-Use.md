@@ -1,4 +1,4 @@
-# Acceptable Use
+# Acceptable Use ✌🏻
 
 TrevVM is intended for authorized development, testing, education, accessibility, personal computing, and remote desktop experimentation.
 
