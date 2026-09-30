@@ -1,10 +1,10 @@
-# TrevVM Wiki
+# TrevVM Wiki🖧
 
 Welcome to the TrevVM documentation hub.
 
 TrevVM packages a browser-accessible Linux desktop environment using the LinuxServer KasmVNC base image, Docker, and an interactive Textual installer. It is intended for personal projects, development, testing, and other environments where you have permission to run containers and access the required host capabilities.
 
-## Quick links
+## Quick links💾
 
 - [Installation](Installation)
 - [Configuration](Configuration)
@@ -14,11 +14,11 @@ TrevVM packages a browser-accessible Linux desktop environment using the LinuxSe
 - [Contributing](Contributing)
 - [Acceptable use](Acceptable-Use)
 
-## Project scope
+## Project scope📌
 
 TrevVM builds a Docker image based on `ghcr.io/linuxserver/baseimage-kasmvnc:ubuntujammy`, exposes the KasmVNC web interface on port `3000`, and persists desktop state in `/config`. The installer can select a desktop environment and optional applications before the image is built.
 
-## Support
+## Support⚙️
 
 Before opening an issue:
 
