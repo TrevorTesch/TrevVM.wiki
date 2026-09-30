@@ -1,4 +1,4 @@
-# Troubleshooting
+# Troubleshooting ☠️
 
 ## The installer does not start
 
