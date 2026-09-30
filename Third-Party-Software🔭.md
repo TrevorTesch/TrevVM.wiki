@@ -1,4 +1,4 @@
-# Third-Party Software
+# Third-Party Software🔭
 
 TrevVM is built on and downloads software from third parties. Important components include:
 
