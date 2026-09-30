@@ -1,6 +1,6 @@
-# Installation
+# Installation🛠️
 
-## Requirements
+## Requirements🗃
 
 You need a Linux environment with:
 
@@ -11,7 +11,7 @@ You need a Linux environment with:
 
 KVM is optional. The installer records an `enablekvm` choice, and the launch command uses `/dev/kvm` only when enabled and available.
 
-## Codespaces quick start
+## Codespaces quick start⏭
 
 The repository README describes using a blank GitHub Codespace. In an authorized Codespace or another authorized Linux host:
 
@@ -23,7 +23,7 @@ chmod +x install.sh
 
 The script clones the repository, installs the Python `textual` package, launches `installer.py`, builds the Docker image without cache, installs `jq`, saves the initial configuration, and starts the container.
 
-## Manual build
+## Manual build➔
 
 ```bash
 git clone https://github.com/TrevorTesch/TrevVM.git
@@ -35,7 +35,7 @@ docker build -t trevvm . --no-cache
 
 The interactive installer writes `options.json`. The Docker build copies the repository's `root/` tree into the image and installs the selected desktop environment and applications.
 
-## Start the container
+## Start the container☞
 
 The supported launch path is the final portion of `install.sh`, because it applies the selected options and mounts the saved configuration. If you start the image manually, expose port `3000` and mount a persistent directory at `/config`:
 
