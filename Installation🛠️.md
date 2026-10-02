@@ -9,7 +9,8 @@ You need a Linux environment with:
 - Internet access for the repository, Ubuntu packages, the base image, and selected application downloads.
 - A host port available for the web interface. The default is `3000`.
 
-KVM is optional. The installer records an `enablekvm` choice, and the launch command uses `/dev/kvm` only when enabled and available.
+> ### KVM is optional. The installer records an `enablekvm` choice, and the launch command uses `/dev/kvm` only when enabled and available.
+> ### Also recommended to make a fork of the repo. You can upload your changes from codespaces to fork. Then you can use that as a save state.
 
 ## Codespaces quick start⏭
 
