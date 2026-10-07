@@ -8,7 +8,7 @@ TrevVM is distributed as open-source software. TrevVM and its maintainers does n
 
 When you run TrevVM, data may still be processed by the systems you choose to use, including:
 
-- GitHub and GitHub Codespaces, if you clone or run the project there. (I advise Ublock origin)
+- GitHub and GitHub Codespaces, if you clone or run the project there.
 - Docker and the container runtime on your host.
 - Ubuntu package repositories and other download services used by the image or optional application installers.
 - The websites and services accessed from the desktop environment.
