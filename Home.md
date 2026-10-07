@@ -1,1 +1,1 @@
-Welcome to the TrevVM wiki!
+[Main Page](Main Page)
