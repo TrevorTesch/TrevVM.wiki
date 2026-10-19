@@ -1,5 +1,5 @@
 # Installation🛠️
-
+20 min max to install this. 
 ## Requirements🗃
 
 You need a Linux environment with:
@@ -14,7 +14,7 @@ You need a Linux environment with:
 
 ## Codespaces quick start⏭
 
-The repository README describes using a blank GitHub Codespace. In an authorized Codespace or another authorized Linux host:
+The repository README describes using a blank GitHub Codespace. In an Codespace or another authorized Linux host:
 
 ```bash
 curl -O https://raw.githubusercontent.com/TrevorTesch/TrevVM/main/install.sh
@@ -54,3 +54,4 @@ docker run -d --name TrevVM \
 Only add `--device=/dev/kvm` when you have permission to use host KVM and the device is present. Review the security implications before using `--security-opt seccomp=unconfined`.
 
 Open the forwarded port in the host or Codespaces interface. Do not expose an unauthenticated desktop service to the public internet.
+
