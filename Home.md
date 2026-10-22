@@ -2,7 +2,7 @@
 
 Welcome to the TrevVM documentation hub.
 
-TrevVM packages a browser-accessible Linux desktop environment using the LinuxServer KasmVNC base image, Docker, and an interactive Textual installer. It is intended for personal projects, development, testing, and other environments where you have permission to run containers and access the required host capabilities.
+TrevVM packages a browser-accessible Linux desktop environment using the LinuxServer KasmVNC base image, Docker, and an interactive Textual installer.
 
 ## Quick links💾
 
