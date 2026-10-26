@@ -12,7 +12,6 @@ TrevVM packages a browser-accessible Linux desktop environment using the LinuxSe
 - [Security and privacy](Security-and-Privacy)
 - [Third-party software](Third-Party-Software)
 - [Contributing](Contributing)
-- [Acceptable use](Acceptable-Use)
 
 ## Project scope📌
 
