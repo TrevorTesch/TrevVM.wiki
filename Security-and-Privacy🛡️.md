@@ -24,7 +24,6 @@ If you open an issue or discussion, GitHub processes the information you submit.
 
 ## Security guidance🤖
 
-- Use TrevVM only on systems and networks where you have authorization.
 - Keep Docker, the host OS, and the base image updated.
 - Do not expose port `3000` directly to an untrusted network.
 - Review every shell installer before running it and pin or verify dependencies for production use.
