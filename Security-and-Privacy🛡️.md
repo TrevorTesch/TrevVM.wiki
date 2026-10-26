@@ -29,6 +29,5 @@ If you open an issue or discussion, GitHub processes the information you submit.
 - Review every shell installer before running it and pin or verify dependencies for production use.
 - Treat `--security-opt seccomp=unconfined` and `/dev/kvm` access as privileged settings.
 - Use a dedicated, non-sensitive workspace; the project is not a hardened isolation boundary.
-- Do not use the software to bypass access controls, monitoring, filtering, or acceptable-use policies.
 
 This page is informational and is not legal advice. If the project begins collecting telemetry, operating a hosted service, or receiving personal data, this policy must be reviewed and updated before that change is deployed.
