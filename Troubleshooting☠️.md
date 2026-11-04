@@ -50,3 +50,5 @@ KVM is optional. If `/dev/kvm` is missing or inaccessible, recreate the containe
 ## Reporting an issue😤
 
 Include reproducible steps, the selected desktop and applications, Docker version, host environment, relevant logs, and whether KVM was enabled. Never include credentials, private tokens, or private hostnames.
+
+###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
