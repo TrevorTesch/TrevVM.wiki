@@ -27,3 +27,5 @@ Before opening an issue:
 4. Include the host environment, Docker version, selected desktop, and the exact error.
 
 Security vulnerabilities should be reported privately according to the repository's security policy rather than posted publicly.
+
+###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
