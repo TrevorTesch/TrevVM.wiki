@@ -31,3 +31,5 @@ If you open an issue or discussion, GitHub processes the information you submit.
 - Use a dedicated, non-sensitive workspace; the project is not a hardened isolation boundary.
 
 This page is informational and is not legal advice. If the project begins collecting telemetry, operating a hosted service, or receiving personal data, this policy must be reviewed and updated before that change is deployed.
+
+###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
