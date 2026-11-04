@@ -48,7 +48,6 @@ Verify that the selected desktop environment is supported by the corresponding s
 KVM is optional. If `/dev/kvm` is missing or inaccessible, recreate the container without `--device=/dev/kvm` and ensure the installer configuration does not request KVM acceleration.
 
 ## Reporting an issue😤
-
-Include reproducible steps, the selected desktop and applications, Docker version, host environment, relevant logs, and whether KVM was enabled. Never include credentials, private tokens, or private hostnames.
+If you don't know a good issue, we automatically have a issue template. You <b>MUST</b> report this in discussions.
 
 ###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
