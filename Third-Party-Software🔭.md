@@ -11,3 +11,5 @@ TrevVM is built on and downloads software from third parties. Important componen
 Each third-party component remains subject to its own license, trademarks, privacy policy, and terms of service. TrevVM does not grant permission to redistribute proprietary software, bypass licensing, or use third-party brands as if they were affiliated with this project.
 
 Before distributing an image containing optional applications, review the applicable licenses and distribution rules. Keep attribution and license notices required by those components.
+
+###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
