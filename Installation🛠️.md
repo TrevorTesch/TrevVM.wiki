@@ -55,3 +55,4 @@ Only add `--device=/dev/kvm` when you have permission to use host KVM and the de
 
 Open the forwarded port in the host or Codespaces interface. Do not expose an unauthenticated desktop service to the public internet.
 
+###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
