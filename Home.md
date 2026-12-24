@@ -28,4 +28,4 @@ Before opening an issue:
 
 Security vulnerabilities should be reported privately according to the repository's security policy rather than posted publicly.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
