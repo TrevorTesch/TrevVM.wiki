@@ -28,4 +28,4 @@ The selected desktop environment determines the startup script copied to `/defau
 
 The image exposes TCP port `3000`. The launch script sets `PUID=1000`, `PGID=1000`, `TZ=Etc/UTC`, `SUBFOLDER=/`, and `TITLE=TrevVM`. Change these values only when you understand the behavior of the LinuxServer base image and your deployment environment.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
