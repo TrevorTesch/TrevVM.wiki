@@ -1,5 +1,5 @@
 # Installation🛠️
-20 min max to install this. 
+60 min max to install this. 
 ## Requirements🗃
 
 You need a Linux environment with:
@@ -10,11 +10,11 @@ You need a Linux environment with:
 - A host port available for the web interface. The default is `3000`.
 
 > ### KVM is optional. The installer records an `enablekvm` choice, and the launch command uses `/dev/kvm` only when enabled and available.
-> ### Also recommended to make a fork of the repo. You can upload your changes from codespaces to fork. Then you can use that as a save state.
+> ### Also recommended to make a fork of the repo. You can upload your changes from codespaces to fork. Then you can use that as a save state. (what ever happens to the codespaces if you cant access it.)
 
 ## Codespaces quick start⏭
 
-The repository README describes using a blank GitHub Codespace. In an Codespace or another authorized Linux host:
+The repository README describes using a blank GitHub Codespace. In an Codespace or another Linux host:
 
 ```bash
 curl -O https://raw.githubusercontent.com/TrevorTesch/TrevVM/main/install.sh
@@ -55,4 +55,4 @@ Only add `--device=/dev/kvm` when you have permission to use host KVM and the de
 
 Open the forwarded port in the host or Codespaces interface. Do not expose an unauthenticated desktop service to the public internet.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
