@@ -24,4 +24,4 @@ A useful pull request includes:
 
 Contributions are expected to follow the repository's Apache License 2.0 terms unless a separate written agreement applies.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
