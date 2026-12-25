@@ -2,9 +2,9 @@
 
 ## Privacy policy😥
 
-**Effective date:** 2026-11-3
+**Effective date:** 2026-12-24
 
-TrevVM is distributed as open-source software. TrevVM and its maintainers does not intentionally operate a central TrevVM telemetry service, and the code reviewed for this documentation does not implement analytics, account tracking, or a TrevVM-hosted data collection endpoint.
+TrevVM is distributed as open-source software. TrevVM and its maintainers does not intentionally operate a central TrevVM telemetry service, and the code reviewed for this documentation does not implement analytics, account tracking, or a TrevVM-hosted data collection endpoint. (At All)
 
 When you run TrevVM, data may still be processed by the systems you choose to use, including:
 
@@ -32,4 +32,4 @@ If you open an issue or discussion, GitHub processes the information you submit.
 
 This page is informational and is not legal advice. If the project begins collecting telemetry, operating a hosted service, or receiving personal data, this policy must be reviewed and updated before that change is deployed.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
