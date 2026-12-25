@@ -12,4 +12,4 @@ Each third-party component remains subject to its own license, trademarks, priva
 
 Before distributing an image containing optional applications, review the applicable licenses and distribution rules. Keep attribution and license notices required by those components.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
