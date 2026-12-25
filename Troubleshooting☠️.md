@@ -50,4 +50,4 @@ KVM is optional. If `/dev/kvm` is missing or inaccessible, recreate the containe
 ## Reporting an issue😤
 If you don't know a good issue, we automatically have a issue template. You <b>MUST</b> report this in discussions.
 
-###### (C) 2026-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/TrevorTesch/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
